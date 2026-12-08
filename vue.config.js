@@ -20,7 +20,7 @@ module.exports = {
     stylelint: {}
   },
   pwa: {
-    name: 'tom1',
+    name: 'cfr',
     workboxOptions: {
       include: [
         /\.html$/,
@@ -33,6 +33,6 @@ module.exports = {
   },
   publicPath:
     process.env.NODE_ENV === 'production'
-      ? '/tom1/'
+      ? '/cfr/'
       : '/'
 };
